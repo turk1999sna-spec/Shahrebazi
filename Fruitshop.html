@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#285542">
+<title>مغازه‌ی میوه‌ی مهروز | آموزگار: سونیا مهروز</title>
+<style>
+:root{--ink:#243d31;--green:#285b42;--dark:#173d2c;--light:#eff7e9;--cream:#fffaf0;--yellow:#ffcc61;--orange:#c75b1c;--muted:#6d766c;--line:#dce5d5;--wood:#8b603e;--shadow:0 12px 34px #203d301a}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Vazirmatn,Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 85% -10%,#ffe8b1 0,transparent 45%),linear-gradient(145deg,#e9f4dc,#f9f4df 50%,#dcebd8);min-height:100vh;min-height:100dvh;padding:18px 12px 28px}
+button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible{outline:3px solid #e89a25;outline-offset:3px}button{-webkit-tap-highlight-color:transparent} [hidden]{display:none!important}
+.app{max-width:980px;margin:auto;background:var(--cream);border:1px solid #e8dfc7;border-radius:26px;box-shadow:0 20px 70px #30492b28;overflow:hidden}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 22px;background:#fffdf6;border-bottom:1px solid #ebe4d4}.brand{display:flex;align-items:center;gap:9px}.brand-icon{font-size:23px;background:#e7f2dd;border-radius:13px;padding:7px}.brand strong{display:block;color:var(--green);font-size:15px}.brand small{display:block;color:#716b5d;font-size:11px;margin-top:3px}
+.icon-btn{background:#edf4e8;color:var(--green);border:1px solid #d5e5ce;border-radius:12px;padding:9px 12px;min-height:44px;font-weight:bold;font-size:13px}
+.main{padding:22px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,4vw,43px);line-height:1.55;color:var(--dark)}h2{font-size:24px;color:var(--dark)}p{line-height:1.85}
+.primary{border:0;border-radius:15px;background:var(--green);color:white;padding:13px 22px;font-weight:900;font-size:17px;box-shadow:0 4px 0 #163c2a;min-height:49px}.primary:not(:disabled):hover{background:#35724e}.primary:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #163c2a}.secondary{border:1px solid #d8ded2;border-radius:13px;padding:11px 14px;min-height:45px;background:#fffdf7;color:var(--green);font-size:14px;font-weight:bold}.secondary:hover:not(:disabled){background:#eff7e9}
+.start-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.start-copy{padding:12px 12px 12px 0}.eyebrow{display:inline-block;background:#e5efdb;color:#356048;border-radius:30px;padding:7px 13px;font-size:13px;font-weight:bold;margin-bottom:12px}.intro-text{font-size:16px;margin:12px 0 18px;color:#516555}.start-copy label{display:block;font-weight:bold;font-size:14px;margin-bottom:8px}.name-input{width:100%;border:2px solid #c5d7bc;border-radius:15px;padding:13px 15px;background:#fff;color:var(--ink);font-size:18px;min-height:50px}.start-copy .primary{width:100%;margin-top:13px}.features{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.feature{font-size:12px;white-space:nowrap;color:#52644f}
+.hero-art{position:relative;min-height:375px;overflow:hidden;background:linear-gradient(180deg,#c8e8ce 0%,#e0f0d7 50%,#efd7b0 50%,#d9b88c 100%);border-radius:23px;border:1px solid #d3ddc2;display:flex;align-items:center;justify-content:center}
+.hero-art:before{content:"";position:absolute;inset:0 0 auto;height:58px;background:repeating-linear-gradient(90deg,#2c7148 0 32px,#fdf5db 32px 64px);border-bottom:7px solid #265d3c;clip-path:polygon(0 0,100% 0,100% 90%,96% 100%,92% 90%,88% 100%,84% 90%,80% 100%,76% 90%,72% 100%,68% 90%,64% 100%,60% 90%,56% 100%,52% 90%,48% 100%,44% 90%,40% 100%,36% 90%,32% 100%,28% 90%,24% 100%,20% 90%,16% 100%,12% 90%,8% 100%,4% 90%,0 100%)}
+.shop-sign{position:absolute;top:69px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#775034;border:3px solid #c79b62;color:#ffe8b1;border-radius:8px;padding:7px 16px;font-weight:bold;box-shadow:0 4px 0 #6c4a3144;font-size:14px}
+.hero-seller{width:58%;max-width:235px;position:absolute;bottom:36px;z-index:2;filter:drop-shadow(0 6px 5px #714c3330);animation:float 3s ease-in-out infinite}.seller-svg{width:100%;height:auto;display:block}
+.hero-baskets{position:absolute;bottom:11px;left:0;right:0;display:flex;justify-content:space-around;z-index:3;gap:6px;padding:0 12px}.hero-crate{background:repeating-linear-gradient(#a56d40 0 12px,#8c5734 12px 15px);border:3px solid #714828;border-radius:9px;width:30%;height:62px;position:relative;box-shadow:0 5px 0 #784f2933;display:flex;align-items:center;justify-content:center}.hero-crate svg{width:60px;height:60px;position:absolute;top:-29px;filter:drop-shadow(0 3px 1px #70472222)}.hero-crate svg:first-child{right:0}.hero-crate svg:last-child{left:0}.sun{position:absolute;top:115px;right:20px;color:#fff4bb;font-size:45px}
+@keyframes float{50%{transform:translateY(-5px)}}@keyframes bob{50%{transform:rotate(2deg) translateY(3px)}}@keyframes pop{from{transform:scale(.75);opacity:0}to{transform:scale(1);opacity:1}}
+.progress-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px;font-size:14px;font-weight:bold}.progress-head #studentLabel{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:55%}.step-label{color:var(--green)}.steps{display:flex;gap:7px;margin-bottom:18px}.step{height:8px;border-radius:8px;flex:1;background:#e4e6d9}.step.done{background:#4b9556}.step.current{background:#e2a443}
+.game-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:17px;align-items:start}.left-panel,.right-panel{min-width:0}.dialog{display:flex;gap:12px;align-items:center;min-height:115px;background:#eff6e7;border:1px solid #d6e5cb;border-radius:18px;padding:10px 12px;margin-bottom:13px}.seller{width:75px;flex-shrink:0;text-align:center}.seller svg{height:93px;width:75px}.seller-state{font-size:10px;font-weight:bold;color:#517652}.bubble{flex:1;min-width:0}.task-type{font-size:11px;color:#527b4c;font-weight:bold;display:block;margin-bottom:4px}.question{font-size:16px;line-height:1.85;font-weight:bold}
+.shop{background:#f6e8cd;border:1px solid #e0cba6;border-radius:18px;overflow:hidden}.awning{height:17px;background:repeating-linear-gradient(90deg,#377448 0 27px,#fff8e4 27px 54px);border-bottom:3px solid #2e6942}.shop-header{display:flex;justify-content:space-between;align-items:center;gap:5px;padding:10px 12px 3px}.shop-header strong{font-size:15px;color:#69462c}.shop-header span{font-size:11px;color:#78674f}.fruit-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:9px 9px 13px}.fruit-card{position:relative;min-width:0;background:#fff8e9;border:1px solid #e3cda9;border-radius:12px;text-align:center;padding:8px 2px 6px;opacity:.79}.fruit-card.selected{background:#fff9db;border:2px solid #da8c24;opacity:1;box-shadow:0 3px 0 #da8c2425;padding:7px 1px 5px}.fruit-card svg{display:block;width:100%;height:auto;max-width:90px;max-height:76px;margin:auto}.fruit-name{font-weight:bold;font-size:13px;white-space:nowrap}.price{font-weight:900;color:#aa4217;font-size:clamp(11px,1.9vw,15px);white-space:nowrap;margin-top:5px}.selected-mark{position:absolute;top:3px;left:3px;background:#2c7449;color:white;font-size:10px;border-radius:50%;width:17px;height:17px;line-height:17px}.shelf{height:18px;background:repeating-linear-gradient(0deg,#805633 0 5px,#a06d43 5px 12px,#b17e4f 12px 18px)}
+.money-note{display:flex;align-items:center;gap:10px;background:#fffdf4;border:1px solid #e0d9c6;border-radius:13px;margin-top:12px;padding:9px 12px;font-size:13px;font-weight:bold}.bill{width:68px;height:35px;flex-shrink:0;border-radius:5px;background:#cae3b9;border:2px solid #467a46;display:grid;place-items:center;outline:1px solid #89ac72;outline-offset:-5px;color:#254d2c;font-size:17px;font-weight:900}
+.wallet{border:1px solid #e4dcc7;border-radius:19px;background:#fffdf6;padding:14px;box-shadow:0 6px 15px #544b2910}.wallet h2{font-size:18px;margin-bottom:3px}.wallet-caption{font-size:12px;color:#6b7567;line-height:1.7}.coin-picker{display:flex;align-items:center;justify-content:space-evenly;gap:8px;margin:13px 0 14px}.coin-btn{background:none;border:0;border-radius:14px;color:#564837;min-width:64px;display:flex;flex-direction:column;align-items:center;gap:7px;padding:4px 2px;font-weight:bold;font-size:12px}.coin-btn:not(:disabled):hover{background:#f7ecda}.coin-btn:active:not(:disabled){transform:scale(.93)}
+.coin{--edge:#90671a;--rim:#dba033;--face:radial-gradient(circle at 34% 26%,#fff5b4,#f6c642 48%,#dd9b27);--coin-ink:#65450d;display:grid;place-items:center;position:relative;width:65px;height:65px;border-radius:50%;background:var(--face);border:3px solid var(--rim);box-shadow:0 5px 0 var(--edge),inset 0 2px 4px #ffffffbb,0 6px 11px #55422628;color:var(--coin-ink);font-size:27px;font-weight:900;line-height:1}
+.coin:after{content:"";position:absolute;inset:4px;border:1px dashed var(--edge);border-radius:50%;opacity:.55;pointer-events:none}.coin.v5{--edge:#925020;--rim:#c77a34;--face:radial-gradient(circle at 34% 26%,#ffdeb0,#eaa565 52%,#c16c2e);--coin-ink:#6d3514}.coin.v1{--edge:#8a8b81;--rim:#b9bdb5;--face:radial-gradient(circle at 34% 26%,#fff,#d5d9d3 48%,#a7ada6);--coin-ink:#3b4943}
+.tray{background:#efe2c9;border:2px dashed #c0a475;border-radius:14px;min-height:83px;padding:10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}.tray-empty{font-size:13px;color:#796b55;text-align:center;line-height:1.8}.tray-coin{border:0;background:transparent;padding:4px;min-height:43px;min-width:43px;display:grid;place-items:center;animation:pop .18s ease-out}.tray-coin .coin{width:34px;height:34px;font-size:16px;border-width:2px;box-shadow:0 3px 0 var(--edge),inset 0 1px 3px #ffffffa0}.tray-coin .coin:after{inset:3px}.tray-caption{font-size:11px;color:#746b5b;text-align:center;margin:5px 0 10px}
+.total{background:#285b42;color:#fff;border-radius:14px;display:flex;align-items:center;justify-content:space-between;padding:10px 14px;font-weight:bold;font-size:14px;gap:8px}.total-value{color:#ffe0a0;font-size:26px;font-weight:900}.total-unit{font-size:13px;color:#fffbef}
+.actions{display:grid;grid-template-columns:1fr 1.65fr;gap:9px;margin-top:12px}.hint-btn{width:100%;margin-top:10px;color:#755817;background:#fff4d8;border:1px solid #e9d39f}.hint{background:#fff6dd;border:1px solid #e7d09a;font-size:14px;padding:10px 12px;border-radius:12px;line-height:1.9;margin-top:9px;color:#74551a}.math{direction:ltr;unicode-bidi:isolate;display:block;text-align:center;font-size:20px;font-weight:900;line-height:1.9;letter-spacing:1px}
+.feedback{margin-top:12px;border-radius:14px;padding:11px 13px;font-size:14px;line-height:1.9;background:#fff4e2;color:#854c14;border:1px solid #ecd7ad}.feedback.success{background:#e8f4e3;color:#255c34;border-color:#c4dfba}.feedback small{display:block;font-size:12px;margin-top:3px}.next{width:100%;margin-top:12px}
+.win-top{text-align:center}.win-seller{width:128px;margin:auto;animation:float 2s infinite}.win-top h2{font-size:30px;margin:7px 0}.win-stars{color:#eba63a;font-size:30px;letter-spacing:4px;margin:8px 0}.win-top p{color:#49624e;font-weight:bold;font-size:16px}
+.receipt{max-width:560px;margin:22px auto 16px;padding:18px;background:#fffdf6;border:1px dashed #bda27c;border-radius:15px;box-shadow:var(--shadow)}.receipt h3{text-align:center;color:#775333;font-size:18px;padding-bottom:13px;border-bottom:1px dashed #c9b99c}.receipt-item{border-bottom:1px dotted #e2d5be;padding:11px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:14px}.receipt-item small{display:block;font-size:12px;color:#627762;margin-top:4px;line-height:1.75}.receipt-item strong{white-space:nowrap;color:#305d3e}.receipt-total{padding-top:15px;display:flex;align-items:center;justify-content:space-between;font-size:16px;font-weight:bold;color:#6c4c31}.win-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.footer{text-align:center;color:#61705d;padding:11px 12px 15px;font-size:12px;background:#f8f6e9;border-top:1px solid #ebe4d4}
+.confetti{position:fixed;top:-20px;width:10px;height:12px;z-index:99;pointer-events:none;animation:fall var(--time) linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(650deg)}}.seller-sleep .head{animation:bob 3s infinite;transform-origin:120px 155px}.seller-happy .head{animation:pop .3s ease-out;transform-origin:120px 110px}
+@media(max-width:720px){body{padding:8px 6px 16px}.app{border-radius:18px}.topbar{padding:10px 12px;gap:5px}.brand small{font-size:10px}.brand strong{font-size:13px}.brand-icon{font-size:18px;padding:5px}.icon-btn{font-size:12px;padding:7px 9px}.main{padding:12px}.start-grid,.game-grid{grid-template-columns:1fr;gap:12px}.start-copy{padding:3px 2px 5px}.hero-art{min-height:270px;grid-row:1}.hero-seller{max-width:155px;bottom:34px}.shop-sign{top:48px;font-size:12px;padding:4px 11px}.hero-art:before{height:41px}.sun{top:85px}.hero-crate{height:48px}.hero-crate svg{height:48px;width:48px;top:-23px}.features{margin-top:15px}.intro-text{margin:8px 0 13px}.progress-head{margin-bottom:8px;font-size:12px}.steps{margin-bottom:11px}.dialog{min-height:91px;padding:7px 9px;gap:9px;margin-bottom:9px}.seller{width:58px}.seller svg{width:58px;height:70px}.question{font-size:14px}.fruit-card svg{max-height:60px}.fruit-name{font-size:12px}.price{font-size:12px}.fruit-grid{padding:6px;gap:4px}.fruit-card{padding:6px 1px}.fruit-card.selected{padding:5px 0}.money-note{margin-top:8px;padding:7px 10px}.wallet{padding:11px}.coin-picker{margin:10px 0 12px}.coin{width:58px;height:58px;font-size:24px}.tray{min-height:63px;padding:7px;gap:4px}.total{padding:7px 12px}.total-value{font-size:23px}.actions{margin-top:9px}.footer{font-size:11px}.win-top h2{font-size:24px}}
+@media(max-width:365px){.main{padding:8px}.fruit-name,.price{font-size:10px}.fruit-grid{gap:3px;padding:5px}.question{font-size:13px}.coin-btn{min-width:60px}.hero-art{min-height:255px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{body{padding:0;background:white}.app{box-shadow:none;border:0}.topbar,.win-actions,.footer,.win-seller,.win-stars,.confetti{display:none!important}.receipt{box-shadow:none}.main{padding:0}}
+</style>
+<style>.mb-return{max-width:980px;margin:0 auto 10px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 11px;background:#fff8e8;color:#292731;border:1px solid #e8d9bf;border-radius:12px;font:700 13px Tahoma,Arial,sans-serif}.mb-return a{color:#573390;text-decoration:none;padding:6px 8px;display:inline-block}.mb-return a:focus-visible{outline:2px solid #8050b7;border-radius:5px}@media print{.mb-return{display:none!important}}</style></head>
+<body>
+<nav class="mb-return" aria-label="بازگشت به مهربازی"><a href="./index.html">🏠 مهربازی</a><a href="./index.html">بازگشت به همه‌ی بازی‌ها</a></nav>
+<!-- برداشتی از طراحی اختصاصی سونیا مهروز: میوه‌ها و فروشندهٔ برداری، بدون نیاز به اینترنت -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<radialGradient id="appG" cx="30%" cy="25%"><stop stop-color="#ff9a87"/><stop offset=".45" stop-color="#f24937"/><stop offset="1" stop-color="#a92326"/></radialGradient>
+<radialGradient id="orgG" cx="30%" cy="25%"><stop stop-color="#ffe2a0"/><stop offset=".42" stop-color="#ffb135"/><stop offset="1" stop-color="#db6a16"/></radialGradient>
+<linearGradient id="banG" x2=".7" y2="1"><stop stop-color="#fff5a0"/><stop offset=".55" stop-color="#ffd84b"/><stop offset="1" stop-color="#d89a19"/></linearGradient>
+<radialGradient id="peaG" cx="32%" cy="24%"><stop stop-color="#ffe1be"/><stop offset=".4" stop-color="#fbb47b"/><stop offset="1" stop-color="#de6551"/></radialGradient>
+<radialGradient id="manG" cx="36%" cy="25%"><stop stop-color="#fff1a1"/><stop offset=".5" stop-color="#ffbd36"/><stop offset="1" stop-color="#c85824"/></radialGradient>
+<radialGradient id="skin" cx="37%" cy="25%"><stop stop-color="#fff0d6"/><stop offset=".5" stop-color="#fbc791"/><stop offset="1" stop-color="#cb8855"/></radialGradient>
+<linearGradient id="apron" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#62af5e"/><stop offset="1" stop-color="#235940"/></linearGradient>
+<linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#fff8e7"/><stop offset="1" stop-color="#e0c7a6"/></linearGradient>
+<symbol id="banana" viewBox="0 0 100 100"><ellipse cx="50" cy="85" rx="33" ry="5" fill="#795333" opacity=".14"/><path d="M17 25Q13 68 48 76Q75 83 92 48Q94 68 73 84Q49 102 25 81Q7 60 17 25Z" fill="#dca322"/><path d="M16 20Q16 52 43 63Q66 76 90 44Q93 50 86 65Q71 91 45 85Q16 79 11 47Q9 32 16 20Z" fill="url(#banG)"/><path d="M22 34Q25 57 47 67Q66 76 80 61" stroke="#fff5a2" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M15 21l4 -8 6 3 -5 10Z" fill="#80693b"/><circle cx="89" cy="47" r="3" fill="#765332"/></symbol>
+<symbol id="apple" viewBox="0 0 100 100"><ellipse cx="50" cy="87" rx="32" ry="5" fill="#795333" opacity=".15"/><path d="M50 29Q20 11 14 43Q9 72 33 87Q42 91 50 86Q60 92 75 82Q92 63 86 41Q79 15 50 29Z" fill="url(#appG)"/><ellipse cx="30" cy="42" rx="9" ry="14" fill="#fff" opacity=".35" transform="rotate(22 30 42)"/><path d="M50 29Q46 18 53 9" stroke="#65452c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M53 18Q65 5 78 15Q70 29 53 18" fill="#468c45"/></symbol>
+<symbol id="orange" viewBox="0 0 100 100"><ellipse cx="50" cy="87" rx="33" ry="5" fill="#795333" opacity=".15"/><circle cx="50" cy="52" r="36" fill="url(#orgG)"/><ellipse cx="35" cy="36" rx="10" ry="7" fill="#fff" opacity=".38"/><path d="M51 17Q58 8 62 12" fill="none" stroke="#715330" stroke-width="4" stroke-linecap="round"/><path d="M52 15Q68 5 76 19Q61 26 52 15" fill="#4a8f4c"/><g fill="#a95c20" opacity=".3"><circle cx="68" cy="62" r="1.5"/><circle cx="56" cy="70" r="1.5"/><circle cx="72" cy="49" r="1"/><circle cx="44" cy="75" r="1.3"/><circle cx="77" cy="56" r="1.2"/></g></symbol>
+<symbol id="peach" viewBox="0 0 100 100"><ellipse cx="50" cy="88" rx="34" ry="5" fill="#795333" opacity=".15"/><path d="M50 26Q25 13 16 42Q5 69 34 85Q50 94 66 85Q95 69 84 42Q75 13 50 26Z" fill="url(#peaG)"/><path d="M50 27Q38 58 51 84" stroke="#b26350" stroke-width="2.5" opacity=".58" fill="none"/><ellipse cx="31" cy="40" rx="9" ry="11" fill="#fff" opacity=".37"/><path d="M50 25Q48 17 54 11" stroke="#795333" stroke-width="4" fill="none"/><path d="M52 18Q66 7 77 17Q66 28 52 18" fill="#478c49"/></symbol>
+<symbol id="mango" viewBox="0 0 100 100"><ellipse cx="50" cy="87" rx="34" ry="5" fill="#795333" opacity=".15"/><path d="M23 27Q34 10 54 15Q78 20 86 44Q92 69 67 85Q42 99 23 77Q8 59 23 27Z" fill="url(#manG)"/><ellipse cx="35" cy="37" rx="10" ry="15" fill="#fff" opacity=".34" transform="rotate(23 35 37)"/><path d="M47 16Q45 9 50 7" fill="none" stroke="#78512c" stroke-width="4" stroke-linecap="round"/><path d="M50 13Q69 3 78 16Q62 25 50 13" fill="#4c9347"/></symbol>
+</defs></svg>
+<div class="app">
+<header class="topbar"><div class="brand"><div class="brand-icon" aria-hidden="true">🍎</div><div><strong>مغازه‌ی میوه‌ی مهروز</strong><small>پایه دوم دبستان · آموزگار: سونیا مهروز</small></div></div><button id="soundBtn" class="icon-btn" type="button" aria-pressed="true" aria-label="قطع صدا">🔊 صدا روشن</button></header>
+<main class="main">
+<section id="startScreen">
+<div class="start-grid">
+<div class="start-copy"><span class="eyebrow">بازی جمع، تفریق و پول</span><h1>بیا بریم خرید!</h1><p class="intro-text">سلام دوستای پایه دومی! میوه‌ها همه تازه‌ن، فقط حسابِ تو باید درست باشه! اسمت رو بنویس تا با هم خرید کنیم.</p>
+<form id="startForm"><label for="nameInput">اسم قشنگت چیه؟</label><input id="nameInput" class="name-input" placeholder="اینجا اسمت رو بنویس..." autocomplete="off" maxlength="24" required><button class="primary" id="startBtn" type="submit" disabled>شروع خرید 🛒</button></form>
+<div class="features"><span class="feature">✓ ۵ مرحله‌ی هیجان‌انگیز</span><span class="feature">✓ خرید با سکه‌های ریالی</span></div></div>
+<div class="hero-art" aria-hidden="true"><div class="shop-sign">میوه‌فروشی مهروز</div><span class="sun">☀</span><div class="hero-seller" id="heroSeller"></div><div class="hero-baskets"><div class="hero-crate"><svg viewBox="0 0 100 100"><use href="#apple"/></svg><svg viewBox="0 0 100 100"><use href="#apple"/></svg></div><div class="hero-crate"><svg viewBox="0 0 100 100"><use href="#orange"/></svg><svg viewBox="0 0 100 100"><use href="#orange"/></svg></div><div class="hero-crate"><svg viewBox="0 0 100 100"><use href="#banana"/></svg><svg viewBox="0 0 100 100"><use href="#mango"/></svg></div></div></div>
+</div></section>
+<section id="gameScreen" hidden>
+<div class="progress-head"><span id="studentLabel"></span><span id="stageLabel" class="step-label"></span></div><div class="steps" id="steps" role="progressbar" aria-label="پیشرفت بازی" aria-valuemin="0" aria-valuemax="5"></div>
+<div class="game-grid">
+<div class="left-panel"><div class="dialog"><div class="seller"><div id="gameSeller"></div><div class="seller-state" id="sellerLabel"></div></div><div class="bubble"><span id="taskType" class="task-type"></span><p class="question" id="question"></p></div></div>
+<div class="shop"><div class="awning"></div><div class="shop-header"><strong>قیمت میوه‌ها</strong><span>هر کیلو · ریال</span></div><div class="fruit-grid" id="fruits"></div><div class="shelf"></div></div>
+<div class="money-note" id="moneyNote" hidden><div class="bill">۵۰</div><span>اسکناس مشتری: ۵۰ ریال</span></div>
+</div>
+<div class="right-panel"><div class="wallet"><h2 id="walletTitle">کیف پول تو</h2><p class="wallet-caption" id="walletCaption">سکه‌ها رو انتخاب کن و بذار روی پیشخوان.</p><div class="coin-picker" id="coinPicker">
+<button class="coin-btn" data-coin="10" type="button"><span class="coin v10">۱۰</span>۱۰ ریالی</button>
+<button class="coin-btn" data-coin="5" type="button"><span class="coin v5">۵</span>۵ ریالی</button>
+<button class="coin-btn" data-coin="1" type="button"><span class="coin v1">۱</span>۱ ریالی</button></div>
+<div class="tray" id="tray"><span class="tray-empty">🪙 سکه‌ها رو اینجا بذار</span></div><p class="tray-caption">برای برداشتن یک سکه، روی خودش بزن.</p>
+<div class="total"><span>جمع سکه‌ها</span><span><strong class="total-value" id="total" aria-live="polite">۰</strong> <span class="total-unit">ریال</span></span></div>
+<div class="actions"><button id="clearBtn" class="secondary" type="button">پاک کردن</button><button id="payBtn" class="primary" type="button">پرداخت 💰</button></div>
+<button id="hintBtn" class="secondary hint-btn" type="button">💡 راهنمایی می‌خوام</button><div id="hint" class="hint" hidden aria-live="polite"></div>
+<div id="feedback" class="feedback" hidden role="status" aria-live="polite"></div>
+<button id="nextBtn" class="primary next" hidden type="button">مرحله‌ی بعد ←</button>
+</div></div>
+</div>
+</section>
+<section id="winScreen" hidden>
+<div class="win-top"><div class="win-seller" id="winSeller"></div><h2>آفرین! خرید کامل شد</h2><div class="win-stars" aria-label="پنج ستاره">★ ★ ★ ★ ★</div><p id="winText"></p><p id="winSummary"></p></div>
+<div class="receipt"><h3>🧾 رسید خرید از مغازه‌ی مهروز</h3><div id="receiptBody"></div><div class="receipt-total"><span>جمع کل ارزش خریدها</span><strong id="receiptTotal"></strong></div></div>
+<div class="win-actions"><button class="primary" type="button" id="restartBtn">یه بار دیگه خرید کنیم 🛒</button><button class="secondary" type="button" id="printBtn">چاپ رسید 🖨</button></div>
+</section>
+</main><footer class="footer">طراحی و ایده‌ی آموزشی: سونیا مهروز 🌱</footer>
+</div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const fa=n=>String(n).replace(/[0-9]/g,d=>'۰۱۲۳۴۵۶۷۸۹'[+d]);
+const fruitBase=[{id:'banana',name:'موز',emoji:'🍌'},{id:'apple',name:'سیب',emoji:'🍎'},{id:'orange',name:'پرتقال',emoji:'🍊'},{id:'peach',name:'هلو',emoji:'🍑'},{id:'mango',name:'انبه',emoji:'🥭'}];
+let fruits=[],stages=[],currentStage=0,hand=[],receipt=[],name='',locked=false,hintLevel=0,attempts=0,sound=true,audio=null;
+function shuffle(list){const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fruitSVG(id){return '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#'+id+'"/></svg>'}
+function sellerSVG(mood){
+const sleep=mood==='sleep',happy=mood==='happy';
+const eyes=sleep?'<path d="M91 96 Q102 104 113 96 M127 96 Q138 104 149 96" stroke="#3b241b" stroke-width="3.5" stroke-linecap="round" fill="none"/>':'<g fill="white"><ellipse cx="102" cy="95" rx="10" ry="12"/><ellipse cx="138" cy="95" rx="10" ry="12"/></g><g fill="#38251a"><circle cx="104" cy="96" r="5"/><circle cx="140" cy="96" r="5"/></g><g fill="#fff"><circle cx="106" cy="93" r="1.8"/><circle cx="142" cy="93" r="1.8"/></g>';
+const mouth=sleep?'<ellipse cx="120" cy="122" rx="6" ry="4" fill="#8f4037"/>':happy?'<path d="M102 116Q120 139 138 116Z" fill="#813d31"/><path d="M106 119Q120 126 134 119" stroke="#fff3dd" stroke-width="3" stroke-linecap="round" fill="none"/>':'<path d="M107 117Q120 130 133 117" stroke="#813d31" stroke-width="4" stroke-linecap="round" fill="none"/>';
+return '<svg class="seller-svg seller-'+mood+'" viewBox="0 0 240 300" role="img" aria-label="فروشنده‌ی مغازه"><ellipse cx="120" cy="287" rx="83" ry="9" fill="#65472d" opacity=".15"/><path d="M63 193Q76 175 103 179L139 179Q170 174 180 194L192 280H48Z" fill="url(#shirt)"/><path d="M72 196Q42 220 35 269" stroke="url(#shirt)" stroke-width="25" fill="none" stroke-linecap="round"/><path d="M168 196Q198 220 205 269" stroke="url(#shirt)" stroke-width="25" fill="none" stroke-linecap="round"/><ellipse cx="35" cy="277" rx="15" ry="13" fill="url(#skin)"/><ellipse cx="205" cy="277" rx="15" ry="13" fill="url(#skin)"/><path d="M82 183L108 207 120 190 132 207 158 183L163 280H77Z" fill="url(#apron)"/><path d="M92 186L89 224M148 186L151 224" stroke="#26543b" stroke-width="7"/><rect x="101" y="221" width="38" height="36" rx="7" fill="#cfe2b3" opacity=".75"/><path d="M120 239Q111 228 107 238Q106 248 120 252Q133 247 133 238Q129 228 120 239" fill="#e56d4c"/><g class="head"><rect x="105" y="153" width="30" height="30" rx="5" fill="#cf925e"/><ellipse cx="63" cy="116" rx="12" ry="15" fill="url(#skin)"/><ellipse cx="177" cy="116" rx="12" ry="15" fill="url(#skin)"/><ellipse cx="120" cy="109" rx="56" ry="58" fill="url(#skin)"/><path d="M66 79Q61 39 104 33Q151 27 171 62L174 81Q120 64 66 79Z" fill="url(#apron)"/><path d="M67 76Q115 56 172 76L166 91Q122 73 73 90Z" fill="#23523d"/><ellipse cx="117" cy="49" rx="18" ry="5" opacity=".25" fill="#fff"/><path d="M88 80Q100 74 111 80M129 80Q140 74 152 80" fill="none" stroke="#563324" stroke-width="3.5" stroke-linecap="round"/>'+eyes+'<ellipse cx="120" cy="109" rx="9" ry="8" fill="#d99d6d"/><ellipse cx="84" cy="116" rx="11" ry="7" fill="#ea8581" opacity=".55"/><ellipse cx="156" cy="116" rx="11" ry="7" fill="#ea8581" opacity=".55"/>'+mouth+'</g>'+(sleep?'<text x="179" y="55" font-size="17" font-weight="bold" fill="#6c8758">z</text><text x="195" y="36" font-size="14" font-weight="bold" fill="#6c8758">z</text>':happy?'<path d="M41 62Q30 49 24 60Q21 70 41 82Q62 70 58 60Q52 49 41 62" fill="#f07772"/><path d="M193 47Q185 35 178 45Q173 54 193 66Q212 53 208 45Q202 35 193 47" fill="#f07772"/>':'')+'</svg>';
+}
+function setSeller(mood){$('gameSeller').innerHTML=sellerSVG(mood);$('sellerLabel').textContent=mood==='sleep'?'خواب‌آلود':mood==='happy'?'خوشحال!':'خندان'}
+function tone(seq,type='sine',gain=.11){if(!sound)return;try{const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;if(!audio)audio=new Audio();if(audio.state==='suspended')audio.resume().catch(()=>{});seq.forEach(([freq,offset,duration])=>{const t=audio.currentTime+offset,o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(gain,t+.012);g.gain.exponentialRampToValueAtTime(.001,t+duration);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+duration+.01)})}catch(e){/* بازی بدون صدا هم اجرا می‌شود */}}
+function ring(){tone([[880,0,.24],[1100,.11,.25]])}
+function cheer(){tone([[523,0,.25],[659,.10,.25],[784,.20,.25],[1047,.30,.35]],'triangle')}
+function confetti(count){if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const colors=['#f3bf4b','#f17d49','#4f9b5b','#5ba69c','#ed7b89'];for(let i=0;i<count;i++){const c=document.createElement('i');c.className='confetti';c.style.left=Math.random()*100+'%';c.style.background=colors[i%colors.length];c.style.setProperty('--time',(1.3+Math.random()*1.7)+'s');c.style.animationDelay=Math.random()*.4+'s';document.body.append(c);setTimeout(()=>c.remove(),3600)}}
+function createGame(){
+ const prices=shuffle(Array.from({length:11},(_,i)=>i+10)).slice(0,5);
+ fruits=fruitBase.map((f,i)=>({...f,price:prices[i]}));
+ const pairs=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)pairs.push([i,j]);
+ const chosen=shuffle(pairs).slice(0,5);
+ stages=chosen.map((pair,i)=>({type:i<2?'sum':'change',pair}));
+}
+function stageValues(){const stage=stages[currentStage],a=fruits[stage.pair[0]],b=fruits[stage.pair[1]],sum=a.price+b.price;return {stage,a,b,sum,target:stage.type==='sum'?sum:50-sum}}
+function show(id){['startScreen','gameScreen','winScreen'].forEach(s=>$(s).hidden=s!==id);window.scrollTo(0,0)}
+function renderProgress(){ $('stageLabel').textContent='مرحله '+fa(currentStage+1)+' از ۵';$('steps').setAttribute('aria-valuenow',String(currentStage+(locked?1:0)));$('steps').innerHTML=Array.from({length:5},(_,i)=>'<span class="step '+(i<currentStage||(i===currentStage&&locked)?'done':i===currentStage?'current':'')+'"></span>').join('')}
+function loadStage(){
+ locked=false;hand=[];hintLevel=0;attempts=0;
+ const {stage,a,b}=stageValues(),change=stage.type==='change';renderProgress();
+ $('taskType').textContent=change?'باقی‌مانده‌ی پول · تفریق':'حساب خرید · جمع';
+ $('question').textContent=change?'مشتری یک کیلو '+a.name+' و یک کیلو '+b.name+' می‌خرد و ۵۰ ریال می‌دهد. تو فروشنده باش و باقی پولش را برگردان.':'یک کیلو '+a.name+' و یک کیلو '+b.name+' می‌خری. چند ریال باید به فروشنده بدهی؟';
+ $('fruits').innerHTML=fruits.map((f,i)=>{const selected=stage.pair.includes(i);return '<div class="fruit-card '+(selected?'selected':'')+'"'+(selected?' aria-label="'+f.name+'، '+fa(f.price)+' ریال، در خرید"':'')+'>'+(selected?'<span class="selected-mark" aria-hidden="true">✓</span>':'')+fruitSVG(f.id)+'<div class="fruit-name">'+f.name+'</div><div class="price">'+fa(f.price)+' ریال</div></div>'}).join('');
+ $('moneyNote').hidden=!change;$('walletTitle').textContent=change?'صندوق فروشنده':'کیف پول تو';$('walletCaption').textContent=change?'با انتخاب سکه‌ها، باقی پول مشتری رو بفرست.':'سکه‌ها رو انتخاب کن و بذار روی پیشخوان.';$('payBtn').textContent=change?'برگرداندن پول 💰':'پرداخت 💰';
+ $('feedback').hidden=true;$('feedback').className='feedback';$('hint').hidden=true;$('hintBtn').hidden=false;$('hintBtn').textContent='💡 راهنمایی می‌خوام';$('nextBtn').hidden=true;setSeller('sleep');renderHand();ring();
+}
+function renderHand(){
+ const total=hand.reduce((a,b)=>a+b,0);$('total').textContent=fa(total);
+ $('tray').replaceChildren();if(!hand.length){const empty=document.createElement('span');empty.className='tray-empty';empty.textContent='🪙 سکه‌ها رو اینجا بذار';$('tray').append(empty)}
+ hand.forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.className='tray-coin';b.disabled=locked;b.setAttribute('aria-label','برداشتن سکه‌ی '+fa(v)+' ریالی');b.innerHTML='<span class="coin v'+v+'">'+fa(v)+'</span>';b.addEventListener('click',()=>{if(locked)return;hand.splice(i,1);renderHand();clearError()});$('tray').append(b)});
+ document.querySelectorAll('[data-coin]').forEach(b=>b.disabled=locked||total+Number(b.dataset.coin)>50);
+ $('clearBtn').disabled=locked||!hand.length;$('payBtn').disabled=locked||!hand.length;$('hintBtn').disabled=locked;
+}
+function clearError(){if(!locked)$('feedback').hidden=true}
+function addCoin(value){if(locked||hand.reduce((a,b)=>a+b,0)+value>50)return;hand.push(value);tone([[value===10?740:value===5?930:1150,0,.12]]);renderHand();clearError()}
+function showHint(){if(locked)return;const {stage,a,b,sum}=stageValues();hintLevel++;
+ const el=$('hint');el.hidden=false;
+ if(stage.type==='sum'){el.innerHTML='قیمت دو میوه را با هم جمع کن:<span class="math">'+fa(a.price)+' + '+fa(b.price)+' = ؟</span>';$('hintBtn').hidden=true}
+ else if(hintLevel===1){el.innerHTML='اول قیمت دو میوه را با هم جمع کن:<span class="math">'+fa(a.price)+' + '+fa(b.price)+' = ؟</span>بعد، جواب را از ۵۰ کم کن.';$('hintBtn').textContent='💡 راهنمایی بیشتر'}
+ else{el.innerHTML='قیمت خرید: <b>'+fa(sum)+' ریال</b>.<span class="math">۵۰ − '+fa(sum)+' = ؟</span>';$('hintBtn').hidden=true}
+}
+function checkPay(){
+ if(locked||!hand.length)return;attempts++;
+ const {stage,a,b,sum,target}=stageValues(),total=hand.reduce((a,b)=>a+b,0),feedback=$('feedback');
+ feedback.hidden=false;
+ if(total!==target){feedback.className='feedback';feedback.textContent=total<target?'یه کم بیشتر لازم داریم! دوباره حساب کن. 💪':'این بار پول زیادی گذاشتی! دوباره حساب کن. 💪';tone([[330,0,.17],[262,.12,.25]],'sine',.065);setSeller('smile');return}
+ locked=true;receipt.push({a,b,sum,target,type:stage.type,attempts,hintUsed:hintLevel>0});renderProgress();renderHand();$('hint').hidden=true;$('hintBtn').hidden=true;setSeller('happy');cheer();confetti(28);
+ feedback.className='feedback success';
+ const counts=[10,5,1].map(v=>({v,n:hand.filter(c=>c===v).length})).filter(c=>c.n);
+ const coinEquation=counts.flatMap(c=>Array(c.n).fill(fa(c.v))).join(' + ');
+ feedback.innerHTML='✅ آفرین! درست حساب کردی!<span class="math">'+fa(a.price)+' + '+fa(b.price)+' = '+fa(sum)+'</span>'+(stage.type==='change'?'<span class="math">۵۰ − '+fa(sum)+' = '+fa(target)+'</span>':'')+'<small>جمع سکه‌هایی که انتخاب کردی: '+fa(target)+' ریال</small>';
+ if(hand.length<=12)feedback.innerHTML+='<span class="math" style="font-size:15px;letter-spacing:0">'+coinEquation+' = '+fa(target)+'</span>';
+ else feedback.innerHTML+='<small>'+counts.map(c=>fa(c.n)+' سکه‌ی '+fa(c.v)+' ریالی').join('، ')+'</small>';
+ $('nextBtn').hidden=false;$('nextBtn').textContent=currentStage===4?'دیدن رسید خرید 🧾':'مرحله‌ی بعد ←';
+}
+function nextStage(){if(!locked)return;currentStage++;if(currentStage===stages.length)showWin();else{loadStage();window.scrollTo(0,0)}}
+function showWin(){
+ $('winText').textContent='آفرین '+name+' عزیز! از این به بعد تو حساب‌دار مغازه‌ی منی!';
+ const first=receipt.filter(r=>r.attempts===1).length;
+ $('winSummary').textContent='هر ۵ مرحله رو کامل کردی؛ '+fa(first)+' پاسخ درست در تلاش اول!';
+ $('winSeller').innerHTML=sellerSVG('happy');
+ $('receiptBody').innerHTML=receipt.map((r,i)=>'<div class="receipt-item"><div>'+fa(i+1)+'. '+r.a.emoji+' '+r.a.name+' و '+r.b.emoji+' '+r.b.name+'<small>'+fa(r.a.price)+' + '+fa(r.b.price)+' ریال'+(r.type==='change'?' · برگشتی از ۵۰ ریال: '+fa(r.target)+' ریال':'')+'</small></div><strong>'+fa(r.sum)+' ریال</strong></div>').join('');
+ $('receiptTotal').textContent=fa(receipt.reduce((sum,r)=>sum+r.sum,0))+' ریال';show('winScreen');cheer();confetti(75);
+}
+$('heroSeller').innerHTML=sellerSVG('smile');
+$('nameInput').addEventListener('input',()=>{$('startBtn').disabled=!$('nameInput').value.trim()});
+$('startForm').addEventListener('submit',e=>{e.preventDefault();name=$('nameInput').value.trim();if(!name)return;$('studentLabel').textContent='🧒 '+name;createGame();currentStage=0;receipt=[];show('gameScreen');loadStage()});
+document.querySelectorAll('[data-coin]').forEach(btn=>btn.addEventListener('click',()=>addCoin(Number(btn.dataset.coin))));
+$('clearBtn').addEventListener('click',()=>{if(!locked){hand=[];renderHand();clearError()}});$('payBtn').addEventListener('click',checkPay);$('hintBtn').addEventListener('click',showHint);$('nextBtn').addEventListener('click',nextStage);
+$('restartBtn').addEventListener('click',()=>{locked=false;show('startScreen');$('nameInput').value=name;$('startBtn').disabled=!name;$('nameInput').focus()});
+$('printBtn').addEventListener('click',()=>window.print());
+$('soundBtn').addEventListener('click',()=>{sound=!sound;$('soundBtn').textContent=sound?'🔊 صدا روشن':'🔇 صدا خاموش';$('soundBtn').setAttribute('aria-pressed',String(sound));$('soundBtn').setAttribute('aria-label',sound?'قطع صدا':'روشن کردن صدا');if(sound)ring();else if(audio)audio.suspend().catch(()=>{})});
+</script>
+</body>
+</html>
